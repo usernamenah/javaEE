@@ -6,6 +6,7 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
+import jakarta.servlet.ServletContext;
 
 /**
  * Servlet implementation class userSending
@@ -42,6 +43,7 @@ public class userSending extends HttpServlet {
 	    
 	    //==> this is creating a global 
 	    jakarta.servlet.ServletContext context = getServletContext();
+		// ServletContext context = getServletContext();
 	    
 	    
 	    
