@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> GORUP CHAT</title>
+    <style>
+        .main-container { display: flex; gap: 20px; height: 80vh; padding: 20px; }
+        .send-panel { flex: 1; border: 2px solid #007bff; padding: 20px; border-radius: 10px; }
+        .view-panel { flex: 2; border: 2px solid #28a745; border-radius: 10px; overflow: hidden; }
+        iframe { width: 100%; height: 100%; border: none; }
+        input, textarea { width: 100%; margin: 10px 0; padding: 10px; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">GROUP CHAT ABBAILU...! </h2>
+    <div class="main-container">
+        <div class="send-panel">
+            <h3>Send Message AS : Sujith</h3>
+            <form action="userSending" method="POST" target="chatFrame">
+                
+                <textarea name="message" rows="5" placeholder="Type message here..." required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+
+        <div class="view-panel">
+            <iframe name="chatFrame" src="userReceiver"></iframe>
+        </div>
+    </div>
+</body>
+</html>
