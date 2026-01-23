@@ -49,3 +49,21 @@ public class DBUtil {
     }
 
 }
+
+
+//------------- THIS IS HOW TO FETCH FROM SQL -----------------------
+// query string = "select * FROM users" ;
+
+// try ( database connection (get connection) && pre statement  [ we create a obj as prst ] ){
+//          resultrs obj1 = prst.executeQuery();
+// }
+
+// while(obj1.next()){
+//         Int first = obj1.getInt("ID");
+//         String name =  obj1.getString("username");
+//         String date  = obj1.getString("time_date");
+        
+//         System.out.println( first +" --> " + second +" ON " + date  );l
+        
+
+// }
